@@ -11,7 +11,7 @@ object AppDependencies {
     "uk.gov.hmrc"           %% "bootstrap-backend-play-30" % bootstrapPlayVersion,
     "uk.gov.hmrc"           %% "domain-play-30"            % "13.0.0",
     "org.apache.xmlgraphics" % "fop"                       % "2.12",
-    "net.sf.saxon"           % "Saxon-HE"                  % "12.10",
+    "net.sf.saxon"           % "Saxon-HE"                  % "13.1",
     "commons-io"             % "commons-io"                % "2.22.0",
     "uk.gov.hmrc.mongo"     %% "hmrc-mongo-play-30"        % mongoVersion
   )
